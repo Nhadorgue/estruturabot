@@ -50,6 +50,8 @@ def main():
     else:
         print("OPÇÃO INVÁLIDA!!! CANCELANDO...")
 
+    print(f"\n🚨 O projeto {nome_projeto} encontra-se no mesmo nível que o projeto estruturabot!🚨")
+ 
     print("""
              ________________________________________
             |                                        |

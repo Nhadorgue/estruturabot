@@ -12,4 +12,3 @@
 -PASSOS PARA PUXAR DO GITHUB-
 
 1 - Na sua pasta em seu computador local aonde deseja salvar o projeto: Digite "git clone [diretório do projeto que vc quer clonar do GitHub para o seu pc].git"
-            
